@@ -2,14 +2,14 @@ import Layout from '../components/Layout.jsx'
 import Header from '../components/Header.jsx'
 import MainFrame from '../components/MainFrame.jsx'
 import { NodeFull } from '../components/Node.jsx'
-import { ukNode1Menu } from '../data/menus.js'
+import { ukAboutMenu } from '../data/menus.js'
 
-export default function UkNode1() {
+export default function UkAboutPage() {
   return (
     <Layout route="uk/node/1.html">
       <Header
         lang="uk"
-        menu={ukNode1Menu}
+        menu={ukAboutMenu}
         switcher={{ path: 'node/1', targets: { da: 'da/node/1.html', uk: 'uk/node/1.html' } }}
       />
       <MainFrame lang="uk" title="Про нас" breadcrumb>

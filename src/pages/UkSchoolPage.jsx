@@ -4,7 +4,7 @@ import MainFrame from '../components/MainFrame.jsx'
 import { NodeFull } from '../components/Node.jsx'
 import { ukSchoolMenu } from '../data/menus.js'
 
-export default function UkSchool() {
+export default function UkSchoolPage() {
   return (
     <Layout route="uk/school.html">
       <Header

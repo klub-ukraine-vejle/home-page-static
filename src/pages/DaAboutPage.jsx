@@ -2,14 +2,14 @@ import Layout from '../components/Layout.jsx'
 import Header from '../components/Header.jsx'
 import MainFrame from '../components/MainFrame.jsx'
 import { NodeFull } from '../components/Node.jsx'
-import { daPageMenu } from '../data/menus.js'
+import { daMenu } from '../data/menus.js'
 
-export default function DaNode1() {
+export default function DaAboutPage() {
   return (
     <Layout route="da/node/1.html">
       <Header
         lang="da"
-        menu={daPageMenu}
+        menu={daMenu}
         switcher={{ path: 'node/1', targets: { da: 'da/node/1.html', uk: 'uk/node/1.html' } }}
       />
       <MainFrame lang="da" title="Про нас" breadcrumb>

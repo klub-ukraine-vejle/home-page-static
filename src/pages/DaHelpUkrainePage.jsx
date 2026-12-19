@@ -2,14 +2,14 @@ import Layout from '../components/Layout.jsx'
 import Header from '../components/Header.jsx'
 import MainFrame from '../components/MainFrame.jsx'
 import { NodeFull } from '../components/Node.jsx'
-import { daNode6Menu } from '../data/menus.js'
+import { daHelpUkraineMenu } from '../data/menus.js'
 
-export default function DaNode6() {
+export default function DaHelpUkrainePage() {
   return (
     <Layout route="da/node/6.html">
       <Header
         lang="da"
-        menu={daNode6Menu}
+        menu={daHelpUkraineMenu}
         switcher={{ path: 'node/6', targets: { da: 'da/node/6.html', uk: 'uk/node/6.html' } }}
       />
       <MainFrame lang="da" title="HJÆLP TIL UKRAINE" breadcrumb>

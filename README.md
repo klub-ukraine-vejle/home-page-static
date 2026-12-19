@@ -50,7 +50,7 @@ vite.config.js            # Vite config, including the dev server that serves pa
 
 ## Editing content
 
-Edit the page component in `src/pages/` (for example `src/pages/UkPage.jsx` for `uk.html`) to change its text, and `src/data/menus.js` to change a navigation menu. Markup shared by all pages is changed once in `src/components/`. To change a page's title, stylesheets or other `<head>` content, edit its entry in `scripts/page-meta.json`.
+Edit the page component in `src/pages/` (for example `src/pages/UkHomePage.jsx` for `uk.html`) to change its text, and `src/data/menus.js` to change a navigation menu. Markup shared by all pages is changed once in `src/components/`. To change a page's title, stylesheets or other `<head>` content, edit its entry in `scripts/page-meta.json`.
 
 ## Deployment
 

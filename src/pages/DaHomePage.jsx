@@ -2,14 +2,14 @@ import Layout from '../components/Layout.jsx'
 import Header from '../components/Header.jsx'
 import MainFrame from '../components/MainFrame.jsx'
 import { FrontpageView, NodeTeaser } from '../components/Node.jsx'
-import { daPageMenu } from '../data/menus.js'
+import { daMenu } from '../data/menus.js'
 
-export default function DaPage() {
+export default function DaHomePage() {
   return (
     <Layout route="da.html">
       <Header
         lang="da"
-        menu={daPageMenu}
+        menu={daMenu}
         switcher={{ path: '<front>', targets: { da: 'da.html', uk: 'uk.html' } }}
       />
       <MainFrame lang="da">
