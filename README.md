@@ -11,10 +11,12 @@ React version of the Klub Ukraine website. The markup, stylesheets, fonts, image
 
 ## Development
 
+Requires Node.js 20.19+ or 22.12+ (needed by Vite 8).
+
 ```bash
 npm install
 npm run dev      # http://localhost:3000, pages served at their original paths
-npm run build    # static site in dist/
+npm run build    # static site in dist/ (dist-ssr/ is a temporary build step output)
 npm run preview  # serve dist/ locally
 ```
 
@@ -42,6 +44,8 @@ scripts/
 ├── prerender.mjs         # Writes every page into dist/
 └── page-meta.json        # Per-page <head>, <html>/<body> attributes and page settings
 public/                   # Static assets copied as-is to dist/
+vite.config.js            # Vite config, including the dev server that serves pages at their original paths
+.github/workflows/        # GitHub Pages build and deploy
 ```
 
 ## Editing content
@@ -50,4 +54,11 @@ Edit the page component in `src/pages/` (for example `src/pages/UkPage.jsx` for 
 
 ## Deployment
 
-Upload the contents of `dist/` to any static hosting (GitHub Pages, Netlify, S3, ...). Links and assets are relative, exactly as in the original pages.
+The site is deployed to GitHub Pages by `.github/workflows/deploy.yml`: every push to `master` runs `npm ci` and `npm run build`, then publishes `dist/`. It can also be started manually from the Actions tab, and pull requests only run the build.
+
+One-time repository setup (Settings → Pages):
+
+- **Source**: GitHub Actions.
+- **Custom domain**: `klub-ukraina.dk`. The `CNAME` file in `public/` is copied to `dist/`, but the Actions-based deployment ignores it, so the domain must be set in these settings.
+
+The contents of `dist/` also work on any other static hosting (Netlify, S3, ...), since links and assets are relative, exactly as in the original pages.
