@@ -28,7 +28,6 @@ export default function UkNode6() {
             Nødhjælpen bringes ind i Ukraine ved hjælp af gruppens netværk, og fordeles herefter af frivillige
             rundt i Ukraine.
           </p>
-          {' '}
           <img
             alt="Indsamling af nødhjælp til Ukraine i Vejle og omegn"
             data-entity-type="file"
@@ -39,7 +38,6 @@ export default function UkNode6() {
             height="354"
             loading="lazy"
           />
-          {' '}
           <p className="text-align-center">
             <a href="https://www.facebook.com/groups/361860875606347">
               Gruppe i Facebook
@@ -84,55 +82,42 @@ export default function UkNode6() {
             <li>
               Militær, jæger tøj - brugt/ubrugt
             </li>
-            {' '}
             <li>
               Termoundertøj
             </li>
-            {' '}
             <li>
               Termotøj
             </li>
-            {' '}
             <li>
               Varmt tøj til mænd (jakke, trøje, sokker osv. )
             </li>
-            {' '}
             <li>
               Feltrationer (tør mad til forsvar)
             </li>
-            {' '}
             <li>
               Uniformer, arbejdstøj
             </li>
-            {' '}
             <li>
               Skudsikre veste
             </li>
-            {' '}
             <li>
               Hjelmer (Nato modellen)
             </li>
-            {' '}
             <li>
               Kedler til madlavning
             </li>
-            {' '}
             <li>
               Batterier
             </li>
-            {' '}
             <li>
               Lommelygte
             </li>
-            {' '}
             <li>
               Powerbanks 20000 mA
             </li>
-            {' '}
             <li>
               Walkie-talkie&nbsp; - brugt/ ubrugt
             </li>
-            {' '}
             <li>
               Droner DJI Mavic 2 pro – brugt/ ubrugt
             </li>
@@ -145,47 +130,36 @@ export default function UkNode6() {
             <li>
               Børne og babytøj
             </li>
-            {' '}
             <li>
               Tøj og sko til kvinder
             </li>
-            {' '}
             <li>
               Babymad, modermælkserstatning
             </li>
-            {' '}
             <li>
               Bleer
             </li>
-            {' '}
             <li>
               Sengelinned
             </li>
-            {' '}
             <li>
               Tæpper og puder
             </li>
-            {' '}
             <li>
               Sengetøj
             </li>
-            {' '}
             <li>
               Toiletartikler
             </li>
-            {' '}
             <li>
               Spiseklar mad dåsemad, kiks osv.) HASTER
             </li>
-            {' '}
             <li>
               Tør mad (pasta, ris osv.. ) HASTER
             </li>
-            {' '}
             <li>
               Soveposer og luftmadrasser
             </li>
-            {' '}
             <li>
               Engangstallerkner, skeer, kopper osv. Termoflasker MANGE!!!
             </li>
@@ -197,43 +171,33 @@ export default function UkNode6() {
             <li>
               Førstehjælpskasse til individuelt brug
             </li>
-            {' '}
             <li>
               Støttebind i forskellige størrelser
             </li>
-            {' '}
             <li>
               Termodyner/termomåtte
             </li>
-            {' '}
             <li>
               Plaster i forskellige størrelser med og uden sølv
             </li>
-            {' '}
             <li>
               Sterile servietter stof/gaze
             </li>
-            {' '}
             <li>
               Håndsprit, klorhexidin
             </li>
-            {' '}
             <li>
               Smertestillende/antipyretikum
             </li>
-            {' '}
             <li>
               Antidot (aktivkul)
             </li>
-            {' '}
             <li>
               Vandrensningstabletter
             </li>
-            {' '}
             <li>
               Gaffatape
             </li>
-            {' '}
             <li>
               Permanent tusch
             </li>

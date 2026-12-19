@@ -32,7 +32,6 @@ export default function IndexPage() {
               height="447"
               loading="lazy"
             />
-            {' '}
             <p>
               Клуб Україна є некомерційною просвітницькою організацією, яка об’єднує осіб, що беруть активну
               участь в суспільному житті з метою спілкування, обміну інформацією, розширення знань про все, що
@@ -88,7 +87,6 @@ export default function IndexPage() {
                 {"Українці, які вже довго проживають в Данії, звісно, \u200b\u200bтакож запрошуються :)"}
               </span>
             </p>
-            {' '}
             <img
               alt="Українське кафе у Вайле для всіх новоприбулих"
               data-entity-type="file"
@@ -99,7 +97,6 @@ export default function IndexPage() {
               height="589"
               loading="lazy"
             />
-            {' '}
             <p>
               &nbsp;
             </p>
@@ -120,7 +117,6 @@ export default function IndexPage() {
                   <th className="text-align-left" scope="col">
                     Квітень
                   </th>
-                  {' '}
                   <th className="text-align-left" scope="col">
                     Травень
                   </th>
@@ -133,7 +129,6 @@ export default function IndexPage() {
                     <br />
                     - 24.04
                   </td>
-                  {' '}
                   <td>
                     - 8.05
                     <br />

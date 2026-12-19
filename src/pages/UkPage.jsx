@@ -33,7 +33,6 @@ export default function UkPage() {
               height="447"
               loading="lazy"
             />
-            {' '}
             <p>
               <strong>
                 Клуб Україна — це більше, ніж організація.
