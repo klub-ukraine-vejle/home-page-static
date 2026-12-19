@@ -11,7 +11,11 @@ for (const entry of fs.readdirSync(dist, { recursive: true })) {
 }
 
 const { pages } = JSON.parse(fs.readFileSync(path.join(root, 'scripts/page-meta.json'), 'utf8'))
-const manifest = JSON.parse(fs.readFileSync(path.join(dist, 'manifest.json'), 'utf8'))
+// Vite 5+ writes the manifest to .vite/, older versions to the output root.
+const manifestFile = ['.vite/manifest.json', 'manifest.json']
+  .map((name) => path.join(dist, name))
+  .find((file) => fs.existsSync(file))
+const manifest = JSON.parse(fs.readFileSync(manifestFile, 'utf8'))
 const entry = Object.values(manifest).find((chunk) => chunk.isEntry)
 const { render } = await import(pathToFileURL(path.join(root, 'dist-ssr/entry-server.js')))
 
