@@ -9,7 +9,6 @@ export const indexPageMenu = [
     children: [{ title: 'Річні збори клубу 2022', path: 'node/9', to: 'uk/node/9.html' }],
   },
   { title: 'Школа', path: 'node/7', to: 'uk/school.html' },
-  { title: 'Зустрічі українців', path: 'node/8', to: 'uk/regular-meetings.html' },
 ]
 
 export const ukPageMenu = [
