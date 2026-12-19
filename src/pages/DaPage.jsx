@@ -30,7 +30,6 @@ export default function DaPage() {
               Nødhjælpen bringes ind i Ukraine ved hjælp af gruppens netværk, og fordeles herefter af
               frivillige rundt i Ukraine.
             </p>
-            {' '}
             <a href="https://www.facebook.com/groups/361860875606347">
               <img
                 alt="Indsamling af nødhjælp til Ukraine i Vejle og omegn"
@@ -43,7 +42,6 @@ export default function DaPage() {
                 loading="lazy"
               />
             </a>
-            {' '}
             <p className="text-align-center">
               <a href="https://www.facebook.com/groups/361860875606347">
                 Gruppe i Facebook
