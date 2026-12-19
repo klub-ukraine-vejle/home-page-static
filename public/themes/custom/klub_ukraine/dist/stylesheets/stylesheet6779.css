@@ -1,0 +1,25 @@
+article.node .node__content p img {
+  display: inline; }
+
+.header-social {
+  display: none; }
+
+@media (min-width: 75rem) {
+  .header-social {
+    display: block;
+    position: absolute;
+    z-index: 105;
+    left: 0;
+    bottom: -90px;
+    width: 90px;
+    height: 90px;
+    text-align: center; }
+    .header-social a {
+      padding-top: 15px;
+      display: block;
+      color: #2494db; }
+      .header-social a:focus {
+        outline: none; } }
+
+.language-switcher-language-url .is-active {
+  display: none; }
