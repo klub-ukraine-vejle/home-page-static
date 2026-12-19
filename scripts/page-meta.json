@@ -17,7 +17,7 @@
   ],
   "pages": {
     "index.html": {
-      "component": "IndexPage",
+      "component": "HomePage",
       "base": "",
       "htmlAttrs": {
         "lang": "uk",
@@ -29,7 +29,7 @@
       "settings": "{\"path\":{\"baseUrl\":\"\\/\",\"scriptPath\":null,\"pathPrefix\":\"uk\\/\",\"currentPath\":\"node\",\"currentPathIsAdmin\":false,\"isFront\":true,\"currentLanguage\":\"uk\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"user\":{\"uid\":0,\"permissionsHash\":\"4c73afa9a9c12a845ea2cdf9ed66a1c0720dba8bd6b7a25ae78dfc0acfe11754\"}}"
     },
     "uk.html": {
-      "component": "UkPage",
+      "component": "UkHomePage",
       "base": "",
       "htmlAttrs": {
         "lang": "uk",
@@ -41,7 +41,7 @@
       "settings": "{\"path\":{\"baseUrl\":\"\\/\",\"scriptPath\":null,\"pathPrefix\":\"uk\\/\",\"currentPath\":\"node\",\"currentPathIsAdmin\":false,\"isFront\":true,\"currentLanguage\":\"uk\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"user\":{\"uid\":0,\"permissionsHash\":\"4c73afa9a9c12a845ea2cdf9ed66a1c0720dba8bd6b7a25ae78dfc0acfe11754\"}}"
     },
     "da.html": {
-      "component": "DaPage",
+      "component": "DaHomePage",
       "base": "",
       "htmlAttrs": {
         "lang": "da",
@@ -53,7 +53,7 @@
       "settings": "{\"path\":{\"baseUrl\":\"\\/\",\"scriptPath\":null,\"pathPrefix\":\"da\\/\",\"currentPath\":\"node\",\"currentPathIsAdmin\":false,\"isFront\":true,\"currentLanguage\":\"da\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"user\":{\"uid\":0,\"permissionsHash\":\"4c73afa9a9c12a845ea2cdf9ed66a1c0720dba8bd6b7a25ae78dfc0acfe11754\"}}"
     },
     "uk/node/1.html": {
-      "component": "UkNode1",
+      "component": "UkAboutPage",
       "base": "../../",
       "htmlAttrs": {
         "lang": "uk",
@@ -65,7 +65,7 @@
       "settings": "{\"path\":{\"baseUrl\":\"\\/\",\"scriptPath\":null,\"pathPrefix\":\"uk\\/\",\"currentPath\":\"node\\/1\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"uk\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"user\":{\"uid\":0,\"permissionsHash\":\"4c73afa9a9c12a845ea2cdf9ed66a1c0720dba8bd6b7a25ae78dfc0acfe11754\"}}"
     },
     "uk/node/6.html": {
-      "component": "UkNode6",
+      "component": "UkHelpUkrainePage",
       "base": "../../",
       "htmlAttrs": {
         "lang": "uk",
@@ -77,7 +77,7 @@
       "settings": "{\"path\":{\"baseUrl\":\"\\/\",\"scriptPath\":null,\"pathPrefix\":\"uk\\/\",\"currentPath\":\"node\\/6\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"uk\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"user\":{\"uid\":0,\"permissionsHash\":\"4c73afa9a9c12a845ea2cdf9ed66a1c0720dba8bd6b7a25ae78dfc0acfe11754\"}}"
     },
     "uk/node/7.html": {
-      "component": "UkNode7",
+      "component": "UkSchoolNodePage",
       "base": "../../",
       "htmlAttrs": {
         "lang": "uk",
@@ -89,7 +89,7 @@
       "settings": "{\"path\":{\"baseUrl\":\"\\/\",\"scriptPath\":null,\"pathPrefix\":\"uk\\/\",\"currentPath\":\"node\\/7\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"uk\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"user\":{\"uid\":0,\"permissionsHash\":\"4c73afa9a9c12a845ea2cdf9ed66a1c0720dba8bd6b7a25ae78dfc0acfe11754\"}}"
     },
     "uk/school.html": {
-      "component": "UkSchool",
+      "component": "UkSchoolPage",
       "base": "../",
       "htmlAttrs": {
         "lang": "uk",
@@ -101,7 +101,7 @@
       "settings": "{\"path\":{\"baseUrl\":\"\\/\",\"scriptPath\":null,\"pathPrefix\":\"uk\\/\",\"currentPath\":\"node\\/7\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"uk\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"user\":{\"uid\":0,\"permissionsHash\":\"4c73afa9a9c12a845ea2cdf9ed66a1c0720dba8bd6b7a25ae78dfc0acfe11754\"}}"
     },
     "da/node/1.html": {
-      "component": "DaNode1",
+      "component": "DaAboutPage",
       "base": "../../",
       "htmlAttrs": {
         "lang": "da",
@@ -113,7 +113,7 @@
       "settings": "{\"path\":{\"baseUrl\":\"\\/\",\"scriptPath\":null,\"pathPrefix\":\"da\\/\",\"currentPath\":\"node\\/1\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"da\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"user\":{\"uid\":0,\"permissionsHash\":\"4c73afa9a9c12a845ea2cdf9ed66a1c0720dba8bd6b7a25ae78dfc0acfe11754\"}}"
     },
     "da/node/6.html": {
-      "component": "DaNode6",
+      "component": "DaHelpUkrainePage",
       "base": "../../",
       "htmlAttrs": {
         "lang": "da",
@@ -125,7 +125,7 @@
       "settings": "{\"path\":{\"baseUrl\":\"\\/\",\"scriptPath\":null,\"pathPrefix\":\"da\\/\",\"currentPath\":\"node\\/6\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"da\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"user\":{\"uid\":0,\"permissionsHash\":\"4c73afa9a9c12a845ea2cdf9ed66a1c0720dba8bd6b7a25ae78dfc0acfe11754\"}}"
     },
     "da/node/7.html": {
-      "component": "DaNode7",
+      "component": "DaSchoolPage",
       "base": "../../",
       "htmlAttrs": {
         "lang": "da",

@@ -2,14 +2,14 @@ import Layout from '../components/Layout.jsx'
 import Header from '../components/Header.jsx'
 import MainFrame from '../components/MainFrame.jsx'
 import { FrontpageView, NodeTeaser } from '../components/Node.jsx'
-import { indexPageMenu } from '../data/menus.js'
+import { homeMenu } from '../data/menus.js'
 
-export default function IndexPage() {
+export default function HomePage() {
   return (
     <Layout route="index.html">
       <Header
         lang="uk"
-        menu={indexPageMenu}
+        menu={homeMenu}
         switcher={{ path: '<front>', targets: { da: 'da.html', uk: 'uk.html' } }}
       />
       <MainFrame lang="uk">
